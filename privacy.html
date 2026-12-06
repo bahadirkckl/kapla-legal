@@ -33,19 +33,21 @@
   <p>İsteğe bağlı giriş sağlayıcıları (Ayarlar → Hesap ve yedekleme): Apple ile devam edersen Apple adını ve e-posta adresini (veya Apple’ın “E-postamı Gizle” ile ürettiği gizli yönlendirme adresini) paylaşabilir. Google ile devam edersen Google hesabındaki ad ve e-posta adresi paylaşılır. Bunları yalnızca hesabını aynı kimliğe bağlamak ve başka bir cihazda yedeği geri yüklemek için kullanırız.</p>
   <p>İsteğe bağlı sağlık eşitlemesi: yalnızca Ayarlar → Hesap ve yedekleme (veya Gizlilik) içinde “Apple Sağlık ile eşitle” / “Health Connect ile eşitle” anahtarını açarsan. Varsayılan kapalıdır. Açıkken yalnızca kilo (body mass / Weight) okunur ve yazılır; adım, kalp atışı veya başka hiçbir sağlık tipi istenmez.</p>
   <p>Hamilelik / emzirme sorusu: onboarding veya Ayarlar → Profil ve hedefler içinde sorduğumuz bu cevap yalnızca telefonunda kalır; buluta (Supabase) gönderilmez ve profil kolonuna yazılmaz.</p>
+  <p>Sakin mod (kalori / kilo sayılarını gizleme) yalnızca telefonunda kalır; buluta yazılmaz.</p>
   <p>İsteğe bağlı konum (Ramazan): Ayarlar veya onboarding’de “Konumumu kullan”ı seçersen kaba konum (enlem/boylam) alınır. Yalnızca telefonda saklanır; imsak ve iftar saatlerini çevrimdışı hesaplamak için kullanılır. Supabase’e veya başka bir sunucuya gönderilmez.</p>
+  <p>Yedek / geri yükleme alanları (Apple veya Google bağladığında buluta da yazılır): hedef zaman çizelgesi (hafta sayısı ve başlangıç), kilo kayıtları, tamamlanmış prep geçmişi, Kapla Plus abonelik durumu, ücretsiz prep kullanıldı zamanı, gün başlangıç saati, protein seviyesi, düşük karbonhidrat tercihi, kilo sorusu açık/kapalı, Ramazan saat yöntemi (konum / manuel) ve varsa manuel imsak–iftar saatleri. Konumun kendisi taşınmaz.</p>
   <h2>Neden kullanıyoruz</h2>
   <p>Porsiyonlarını ve alışveriş listeni hesaplamak, planını göstermek, hatırlatmaları zamanında göndermek ve hane üyeleriyle ortak planı eşitlemek için. Bilgilerini reklam, profilleme veya satış için kullanmayız.</p>
   <p>Hane üyelik geçmişi yalnızca altı aylık partner değişikliği ve katılım bekleme sürelerini uygulamak için kullanılır.</p>
-  <p>İsteğe bağlı Apple / Google bağlantısı yalnızca bulut yedekleme ve cihazlar arası geri yükleme içindir.</p>
+  <p>İsteğe bağlı Apple / Google bağlantısı yalnızca bulut yedekleme ve cihazlar arası geri yükleme içindir (geçmiş prep, kilo geçmişi, hedef çizelgesi, Plus, ücretsiz prep damgası ve ayarlar dahil).</p>
   <p>İsteğe bağlı sağlık eşitlemesi yalnızca tartı check-in’ini doldurmak, Kapla’da girdiğin kiloyu Sağlık’a yazmak (kaynak: Kapla) ve isteğe bağlı olarak son 6 ayı grafiğe aktarmak içindir. Sağlık verisi reklam veya üçüncü taraflarla paylaşım için kullanılmaz; yalnızca uygulama içinde işlenir.</p>
   <p>İsteğe bağlı konum yalnızca Ramazan imsak/iftar saatlerini cihazda hesaplamak içindir.</p>
   <h2>Nerede saklanıyor</h2>
   <p>Bilgilerin önce kendi cihazında saklanır. İnternete bağlıyken hane eşitlemesi ve yedek için Supabase adlı bulut veritabanı hizmetinde de tutulur. Veritabanı, her kaydı yalnızca sahibinin ve aynı hanedeki üyelerin görebileceği şekilde kilitlidir.</p>
   <p>Hane üyelik geçmişi yalnızca bulutta (Supabase) tutulur; partner değişikliği ve katılım bekleme sürelerini uygulamak için gerekir ve hesap silindiğinde kaldırılır.</p>
   <p>Profil fotoğrafın, bağlantısını bilen herkesin açabileceği bir depolama alanında tutulur. Paylaşmak istemediğin bir fotoğrafı yükleme.</p>
-  <p>Hamilelik / emzirme cevabı yalnızca telefonunda kalır.</p>
-  <p>Ramazan konumu (enlem/boylam) yalnızca telefonunda kalır; buluta yazılmaz.</p>
+  <p>Hamilelik / emzirme cevabı, sakin mod ve Ramazan konumu (enlem/boylam) yalnızca telefonunda kalır; buluta yazılmaz ve yeni telefona geri yüklemede gelmez.</p>
+  <p>Hedef zaman çizelgesi, ücretsiz prep damgası, kilo sorusu tercihi ve Ramazan saat yöntemi profil kaydında tutulur; Apple/Google yedeğiyle yeni cihaza gelir.</p>
   <h2>Kimlerle paylaşılıyor</h2>
   <p>Bir haneye katılırsan hane üyeleri adını, kalori hedefini, diyet ve alerji tercihlerini, ortak prep planını ve ortak kileri görür. Kaçamak öğün kayıtların yalnızca sana aittir.</p>
   <p>Bilgilerin, uygulamayı çalıştırmak için kullandığımız altyapı sağlayıcısı (Supabase) dışında üçüncü kişilerle paylaşılmaz. Uygulamada analiz veya reklam aracı yoktur.</p>
@@ -81,19 +83,21 @@
   <p>Optional sign-in providers (Settings → Account &amp; backup): if you continue with Apple, Apple may share your name and email (or Apple’s private Hide My Email relay address). If you continue with Google, Google shares the name and email on that Google account. We use these only to link your account to that identity and to restore your backup on another device.</p>
   <p>Optional health sync: only if you turn on “Sync with Apple Health” / “Sync with Health Connect” in Settings → Account &amp; backup (or Privacy). It is off by default. When on, only weight (body mass / Weight) is read and written — never steps, heart rate or any other health type.</p>
   <p>Pregnancy / breastfeeding question: the answer we ask during onboarding or in Settings → Profile &amp; goals stays on your phone only; it is never sent to the cloud (Supabase) and never written to a profile column.</p>
+  <p>Calm mode (hiding calorie / weight numbers) stays on your phone only; it is never written to the cloud.</p>
   <p>Optional location (Ramadan): if you choose “Use my location”, coarse coordinates (latitude/longitude) are read. They stay on your phone only and are used offline to compute imsak and iftar times. They are never sent to Supabase or any other server.</p>
+  <p>Backup / restore fields (also written to the cloud when you link Apple or Google): goal timeline (week count and start), weight logs, completed prep history, Kapla Plus entitlement, free-prep-used timestamp, day-start hour, protein level, low-carb preference, weight-prompt on/off, Ramadan hours method (location / manual) and any manual imsak–iftar times. The location itself is not transferred.</p>
   <h2>Why we use it</h2>
   <p>To size your portions and shopping list, show your plan, send reminders on time and keep a shared plan in sync with your household. We do not use your information for ads, profiling or sale.</p>
   <p>Household membership history is used only to enforce the six-month partner-change and join cooldowns.</p>
-  <p>Optional Apple / Google linking is only for cloud backup and restore across devices.</p>
+  <p>Optional Apple / Google linking is only for cloud backup and restore across devices (including past preps, weight history, goal timeline, Plus, the free-prep stamp and settings).</p>
   <p>Optional health sync is only to prefill weigh-in check-ins, write weights you enter in Kapla back to Health (source: Kapla), and optionally import the last 6 months into your chart. Health data is not used for ads or shared with third parties for marketing; it is processed only inside the app.</p>
   <p>Optional location is only to compute Ramadan imsak/iftar times on device.</p>
   <h2>Where it is stored</h2>
   <p>Your information is stored on your device first. When you are online it is also kept in Supabase, a cloud database service, for household sync and backup. Each record is locked so only its owner and members of the same household can read it.</p>
   <p>Household membership history is stored only in the cloud (Supabase); it is needed to enforce partner-change and join cooldowns and is removed when you delete your account.</p>
   <p>Your profile photo is stored where anyone with its link can open it. Do not upload a photo you would not share.</p>
-  <p>Your pregnancy / breastfeeding answer stays on your phone only.</p>
-  <p>Ramadan location (latitude/longitude) stays on your phone only; it is never written to the cloud.</p>
+  <p>Your pregnancy / breastfeeding answer, calm mode and Ramadan location (latitude/longitude) stay on your phone only; they are never written to the cloud and do not come back on restore to a new phone.</p>
+  <p>Goal timeline, free-prep stamp, weight-prompt preference and Ramadan hours method live on your profile row and restore with Apple/Google backup.</p>
   <h2>Who can see it</h2>
   <p>If you join a household, its members see your name, calorie target, diet and allergen preferences, the shared prep plan and the shared pantry. Your cheat-meal log stays private.</p>
   <p>We do not share your information with anyone except the infrastructure provider that runs the app (Supabase). There is no analytics or advertising SDK in the app.</p>
