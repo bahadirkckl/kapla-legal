@@ -20,7 +20,7 @@
 <nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
 <article lang="tr" id="tr">
   <h1>Gizlilik Politikası</h1>
-  <p class="updated">Son güncelleme: 5 Kasım 2026</p>
+  <p class="updated">Son güncelleme: 7 Aralık 2026</p>
   <p>Kapla, toplu yemek hazırlığını (meal prep) planlamana yardım eden bir uygulamadır. Bu metin hangi bilgileri neden kullandığımızı, nerede sakladığımızı ve bunları nasıl silebileceğini anlatır.</p>
   <h2>Topladığımız bilgiler</h2>
   <p>Profil: adın (isteğe bağlı), yaşın, boyun, kilon, hedef kilon, cinsiyetin, hareket seviyen, hedefin, diyet tercihin ve alerjilerin. Kalori ve makro hedeflerin bunlardan hesaplanır; diyet ve alerji bilgisi hane partnerinle ortak prep yapılırken malzemeleri elemek için kullanılır.</p>
@@ -30,6 +30,7 @@
   <p>Hane üyelik geçmişi: hangi haneye ne zaman katılıp ayrıldığın (household_id, user_id, katılma ve ayrılma zamanı). Bu kayıt, altı ayda bir partner değişikliği kuralını sunucuda uygulamak için tutulur; istemci bu tabloya yazamaz, yalnızca kendi satırlarını okuyabilir. Hesabı sildiğinde bu satırlar da silinir.</p>
   <p>Profil fotoğrafı: yalnızca kendin eklersen.</p>
   <p>Teknik: cihazında oluşturulan anonim bir kimlik ve buna bağlı anonim bir hesap kimliği. Kapla’yı e-posta veya şifre olmadan kullanabilirsin.</p>
+  <p>Uygulamayı geliştirmek için anonim kullanım olayları (uygulama açılışı, kurulumun ve turun bitmesi, prep kaydı, ödeme ekranının görülmesi ve satın alma) anonim hesabınla birlikte kaydedilir. Ad, kilo, makro veya plan içeriği gönderilmez. Ayarlar’dan kapatabilirsin; hesabını silersen bu kayıtlar da silinir.</p>
   <p>İsteğe bağlı giriş sağlayıcıları (Ayarlar → Hesap ve yedekleme): Apple ile devam edersen Apple adını ve e-posta adresini (veya Apple’ın “E-postamı Gizle” ile ürettiği gizli yönlendirme adresini) paylaşabilir. Google ile devam edersen Google hesabındaki ad ve e-posta adresi paylaşılır. Bunları yalnızca hesabını aynı kimliğe bağlamak ve başka bir cihazda yedeği geri yüklemek için kullanırız.</p>
   <p>İsteğe bağlı sağlık eşitlemesi: yalnızca Ayarlar → Hesap ve yedekleme (veya Gizlilik) içinde “Apple Sağlık ile eşitle” / “Health Connect ile eşitle” anahtarını açarsan. Varsayılan kapalıdır. Açıkken yalnızca kilo (body mass / Weight) okunur ve yazılır; adım, kalp atışı veya başka hiçbir sağlık tipi istenmez.</p>
   <p>Hamilelik / emzirme sorusu: onboarding veya Ayarlar → Profil ve hedefler içinde sorduğumuz bu cevap yalnızca telefonunda kalır; buluta (Supabase) gönderilmez ve profil kolonuna yazılmaz.</p>
@@ -50,7 +51,7 @@
   <p>Hedef zaman çizelgesi, ücretsiz prep damgası, kilo sorusu tercihi ve Ramazan saat yöntemi profil kaydında tutulur; Apple/Google yedeğiyle yeni cihaza gelir.</p>
   <h2>Kimlerle paylaşılıyor</h2>
   <p>Bir haneye katılırsan hane üyeleri adını, kalori hedefini, diyet ve alerji tercihlerini, ortak prep planını ve ortak kileri görür. Kaçamak öğün kayıtların yalnızca sana aittir.</p>
-  <p>Bilgilerin, uygulamayı çalıştırmak için kullandığımız altyapı sağlayıcısı (Supabase) dışında üçüncü kişilerle paylaşılmaz. Uygulamada analiz veya reklam aracı yoktur.</p>
+  <p>Bilgilerin, uygulamayı çalıştırmak için kullandığımız altyapı sağlayıcısı (Supabase) dışında üçüncü kişilerle paylaşılmaz. Üçüncü taraf analiz veya reklam SDK’sı yoktur; yalnızca yukarıda anlatılan birinci taraf kullanım olayları (Ayarlar’dan kapatılabilir) kaydedilir.</p>
   <p>Apple Sağlık / Health Connect: eşitleme açıksa kilo kayıtları cihazındaki Sağlık platformuyla paylaşılır; Kapla bu veriyi reklam veya analitik için göndermez. Buluttaki kilo geçmişi yalnızca senin hesabına kilitlidir (hane partnerin görmez).</p>
   <h2>Bildirimler</h2>
   <p>Hatırlatmalar (yeme penceresi, sahur/iftar, Pazar prep, buzluk) cihazında planlanır ve Ayarlar → Dil, Görünüm ve Bildirimler bölümünden kapatılabilir.</p>
@@ -70,7 +71,7 @@
 </article>
 <article lang="en" id="en">
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 5 November 2026</p>
+  <p class="updated">Last updated: 7 December 2026</p>
   <p>Kapla helps you plan batch cooking (meal prep). This policy explains what information we use, why, where it is stored and how you can delete it.</p>
   <h2>What we collect</h2>
   <p>Profile: your name (optional), age, height, weight, target weight, sex, activity level, goal, diet preference and allergens. Your calorie and macro targets are calculated from these; diet and allergen data are also used to filter ingredients when you cook a shared prep with a household partner.</p>
@@ -80,6 +81,7 @@
   <p>Household membership history: which household you joined or left and when (household_id, user_id, joined_at, left_at). We keep this so the server can enforce the six-month partner-change rule; the app cannot write to this table and you can only read your own rows. Deleting your account removes these rows too.</p>
   <p>Profile photo: only if you add one.</p>
   <p>Technical: an anonymous ID created on your device and an anonymous account ID linked to it. You can use Kapla without an email or password.</p>
+  <p>To improve the app, anonymous usage events (app open, finishing setup and the tour, saving a prep, seeing the paywall, and completing a purchase) are stored with your anonymous account. Name, weight, macros or plan contents are never sent. You can turn this off in Settings; deleting your account removes these records too.</p>
   <p>Optional sign-in providers (Settings → Account &amp; backup): if you continue with Apple, Apple may share your name and email (or Apple’s private Hide My Email relay address). If you continue with Google, Google shares the name and email on that Google account. We use these only to link your account to that identity and to restore your backup on another device.</p>
   <p>Optional health sync: only if you turn on “Sync with Apple Health” / “Sync with Health Connect” in Settings → Account &amp; backup (or Privacy). It is off by default. When on, only weight (body mass / Weight) is read and written — never steps, heart rate or any other health type.</p>
   <p>Pregnancy / breastfeeding question: the answer we ask during onboarding or in Settings → Profile &amp; goals stays on your phone only; it is never sent to the cloud (Supabase) and never written to a profile column.</p>
@@ -100,7 +102,7 @@
   <p>Goal timeline, free-prep stamp, weight-prompt preference and Ramadan hours method live on your profile row and restore with Apple/Google backup.</p>
   <h2>Who can see it</h2>
   <p>If you join a household, its members see your name, calorie target, diet and allergen preferences, the shared prep plan and the shared pantry. Your cheat-meal log stays private.</p>
-  <p>We do not share your information with anyone except the infrastructure provider that runs the app (Supabase). There is no analytics or advertising SDK in the app.</p>
+  <p>We do not share your information with anyone except the infrastructure provider that runs the app (Supabase). There is no third-party analytics or advertising SDK; only the first-party usage events described above are stored (and you can turn them off in Settings).</p>
   <p>Apple Health / Health Connect: when sync is on, weight samples are shared with the Health platform on your device; Kapla does not send that data for ads or analytics. Cloud weight history stays locked to your account (household partners cannot see it).</p>
   <h2>Notifications</h2>
   <p>Reminders (eating window, sahur/iftar, Sunday prep, freezer) are scheduled on your device and can be turned off in Settings → Language, appearance &amp; notifications.</p>
